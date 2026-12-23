@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Niri + Noctalia Themes
+Name[ru]=Темы Niri + Noctalia
+Comment=Save and switch themes for niri and Noctalia
+Comment[ru]=Сохраняйте и переключайте темы для niri и Noctalia
+Exec=niri-noctalia-themes
+Icon=niri-noctalia-themes
+Terminal=false
+Categories=Settings;DesktopSettings;GTK;Utility;
+StartupNotify=true
+Keywords=theme;niri;noctalia;wallpaper;тема;
